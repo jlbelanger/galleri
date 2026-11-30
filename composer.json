@@ -15,6 +15,7 @@
 		"php": "^8.4"
 	},
 	"require-dev": {
+		"jlbelanger/ci": "dev-main#ee47ee8edbcf41b85ecdb8f6d72eb19e3bedcf78",
 		"php-mock/php-mock": "^2.6.2",
 		"phpunit/phpunit": "^12.5.4",
 		"squizlabs/php_codesniffer": "^4.0.1"
@@ -29,6 +30,12 @@
 			"Tests\\": "tests/"
 		}
 	},
+	"repositories": [
+		{
+			"type": "vcs",
+			"url": "git@github.com:jlbelanger/ci.git"
+		}
+	],
 	"config": {
 		"discard-changes": true
 	}

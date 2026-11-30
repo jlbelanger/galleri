@@ -1,7 +1,7 @@
 :root {
 	/* Colors. */
 	--galleri-primary: #00bfff;
-	--galleri-red: hsl(from var(--galleri-primary) 0 s calc(l * 0.6));
+	--galleri-red: hsl(from var(--galleri-primary) 0deg s calc(l * 0.6));
 	--galleri-green: #006800;
 	--galleri-black: #000;
 	--galleri-darkest: hsl(from var(--galleri-primary) h s calc(l * 0.1));
