@@ -1,19 +1,19 @@
-@import url('~normalize.css/normalize');
-@import url('utilities/variables');
-@import url('base/admin');
-@import url('base/breadcrumb');
-@import url('base/button');
-@import url('base/error');
-@import url('base/file');
-@import url('base/focus');
-@import url('base/folder-list');
-@import url('base/heading');
-@import url('base/image-list');
-@import url('base/input');
-@import url('base/label');
-@import url('base/modal');
-@import url('base/spinner');
-@import url('base/toast');
+@import url('~normalize.css/normalize.css');
+@import url('utilities/variables.css');
+@import url('base/admin.css');
+@import url('base/breadcrumb.css');
+@import url('base/button.css');
+@import url('base/error.css');
+@import url('base/file.css');
+@import url('base/focus.css');
+@import url('base/folder-list.css');
+@import url('base/heading.css');
+@import url('base/image-list.css');
+@import url('base/input.css');
+@import url('base/label.css');
+@import url('base/modal.css');
+@import url('base/spinner.css');
+@import url('base/toast.css');
 
 /* TODO: Clean up. */
 
