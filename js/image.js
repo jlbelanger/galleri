@@ -521,9 +521,7 @@ export default class GalleriImage {
 	}
 
 	static view(e) {
-		e.target.closest('[data-path]')
-			.querySelector('.galleri-link')
-			.click();
+		e.target.closest('[data-path]').querySelector('.galleri-link').click();
 	}
 
 	static getImages() {
