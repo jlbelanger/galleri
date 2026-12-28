@@ -15,6 +15,7 @@
 	},
 	"scripts": {
 		"build": "rm -rf dist/ && npx webpack --mode=production && mv dist/css/minimal.min.css dist/css/galleri.min.css && rm dist/js/theme.min.js dist/js/minimal.min.js",
+		"ci": "cp cypress.env.example.json cypress.env.json && npm run lint",
 		"fix:prettier": "npx prettier --config node_modules/@jlbelanger/ci/.prettierrc . --write",
 		"lint": "npm run lint:css && npm run lint:js && npm run lint:prettier",
 		"lint:css": "npx stylelint 'css/**/*.css'",
