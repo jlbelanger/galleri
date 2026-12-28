@@ -2,13 +2,13 @@ import { galleriAbsoluteUrl, galleriUrl } from '../../support/functions.js';
 
 describe('edit folder', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	describe('when clicking the cancel button', () => {
@@ -166,7 +166,7 @@ describe('edit folder', () => {
 
 	describe('when the input is valid', () => {
 		afterEach(() => {
-			cy.setUploads();
+			cy.task('setUploads');
 		});
 
 		describe('when changing the name', () => {

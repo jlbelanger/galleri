@@ -2,17 +2,17 @@ import { galleriAbsoluteUrl, galleriUrl } from '../../support/functions.js';
 
 describe('delete folder', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	afterEach(() => {
-		cy.setUploads();
+		cy.task('setUploads');
 	});
 
 	describe('with a top-level folder', () => {

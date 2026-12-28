@@ -1,12 +1,12 @@
 describe('auth', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	it('works', () => {

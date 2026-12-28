@@ -2,13 +2,13 @@ import { galleriUrl } from '../../support/functions.js';
 
 describe('add folder', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	describe('with the root folder', () => {
@@ -104,7 +104,7 @@ describe('add folder', () => {
 
 		describe('when the input is valid', () => {
 			afterEach(() => {
-				cy.setUploads();
+				cy.task('setUploads');
 			});
 
 			describe('when the parent is the current folder', () => {
@@ -229,7 +229,7 @@ describe('add folder', () => {
 
 	describe('with a non-root folder', () => {
 		afterEach(() => {
-			cy.setUploads();
+			cy.task('setUploads');
 		});
 
 		describe('when the parent is the current folder', () => {

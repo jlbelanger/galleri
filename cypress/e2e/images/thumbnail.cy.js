@@ -2,13 +2,13 @@ import { galleriUrl } from '../../support/functions.js';
 
 describe('add image', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	describe('with the root folder', () => {

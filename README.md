@@ -17,7 +17,7 @@ Galleri is a databaseless vanilla JavaScript and vanilla PHP photo gallery. Imag
 ## Requirements
 
 - Apache (other servers would presumably work too, but I've only tested with Apache)
-- PHP 8.4+
+- PHP 8.6+
 - [Composer](https://getcomposer.org/)
 
 ## Install

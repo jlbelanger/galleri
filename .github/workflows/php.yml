@@ -8,7 +8,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.5'
+          php-version: '8.6'
       - uses: actions/checkout@v7
       - run: composer install
       - run: ./vendor/bin/phpcs

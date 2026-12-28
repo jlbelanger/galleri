@@ -2,18 +2,18 @@ import { galleriUrl } from '../support/functions.js';
 
 describe('index', () => {
 	before(() => {
-		cy.build();
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	describe('with the root folder', () => {
 		describe('with folders only', () => {
 			it('shows the correct elements', () => {
-				cy.setUploads('cypress/fixtures/current/folders-only');
+				cy.task('setUploads', 'cypress/fixtures/current/folders-only');
 				cy.visit('/');
 				cy.wait('@getFolders');
 				cy.wait('@getFolders2');
@@ -55,7 +55,7 @@ describe('index', () => {
 
 		describe('with images only', () => {
 			it('shows the correct elements', () => {
-				cy.setUploads('cypress/fixtures/current/images-only');
+				cy.task('setUploads', 'cypress/fixtures/current/images-only');
 				cy.visit('/');
 				cy.wait('@getFolders');
 				cy.wait('@getFolders2');
@@ -97,7 +97,7 @@ describe('index', () => {
 
 		describe('with images and folders', () => {
 			it('shows the correct elements', () => {
-				cy.setUploads('cypress/fixtures/current/images-and-folders');
+				cy.task('setUploads', 'cypress/fixtures/current/images-and-folders');
 				cy.visit('/');
 				cy.wait('@getFolders');
 				cy.wait('@getFolders2');
@@ -139,7 +139,7 @@ describe('index', () => {
 
 		describe('with no images or folders', () => {
 			it('shows the correct elements', () => {
-				cy.setUploads('cypress/fixtures/current/no-images-or-folders');
+				cy.task('setUploads', 'cypress/fixtures/current/no-images-or-folders');
 				cy.visit('/');
 				cy.wait('@getFolders');
 				cy.wait('@getFolders2');
@@ -182,7 +182,7 @@ describe('index', () => {
 
 	describe('with a top-level folder', () => {
 		before(() => {
-			cy.setUploads();
+			cy.task('setUploads');
 		});
 
 		describe('with folders only', () => {

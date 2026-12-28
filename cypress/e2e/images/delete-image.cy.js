@@ -2,17 +2,17 @@ import { galleriUrl } from '../../support/functions.js';
 
 describe('delete image', () => {
 	before(() => {
-		cy.setUploads();
-		cy.build();
+		cy.task('setUploads');
+		cy.task('build');
 	});
 
 	beforeEach(() => {
 		cy.setupApi();
-		cy.resetJson();
+		cy.task('resetJson');
 	});
 
 	afterEach(() => {
-		cy.setUploads();
+		cy.task('setUploads');
 	});
 
 	describe('when there are images only in the current folder', () => {
